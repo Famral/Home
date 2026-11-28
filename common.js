@@ -583,7 +583,16 @@
     <footer class="site-footer">
         <div class="container">
             <div class="footer-links-grid">
-                <!-- Col 1: College Predictors -->
+
+                <!-- Col 1: Explore Products -->
+                <div>
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="https://navigator.famral.com/">JoSAA Choice Builder</a></li>
+                        <li><a href="https://database.famral.com/">JoSAA Cutoff Data</a></li>
+                    </ul>
+                </div>
+                <!-- Col 2: College Predictors -->
                 <div>
                     <h4>College Predictors</h4>
                     <ul>
@@ -604,7 +613,7 @@
                     </ul>
                 </div>
 
-                <!-- Col 2: Rank Predictors -->
+                <!-- Col 3: Rank Predictors -->
                 <div>
                     <h4>Rank Predictors</h4>
                     <ul>
@@ -623,7 +632,7 @@
                     </ul>
                 </div>
 
-                <!-- Col 3: Tools & Features -->
+                <!-- Col 4: Tools & Features -->
                 <div>
                     <h4>Percentile Predictors</h4>
                     <ul>
@@ -637,7 +646,7 @@
                     </ul>
                 </div>
 
-                <!-- Col 4: Exams & Counselling -->
+                <!-- Col 5: Exams & Counselling -->
                 <div>
                     <h4>Exams & Counselling</h4>
                     <ul>
@@ -663,17 +672,6 @@
                 </div>
 
 
-                <!-- Col 5: Online Tools -->
-                <div>
-                    <h4>Online Tools</h4>
-                    <ul>
-                        <li><a href="https://tools.famral.com/image">Image Tools</a></li>
-                        <li><a href="https://tools.famral.com/developer">Developer Utilities</a></li>
-                        <li><a href="https://tools.famral.com/academic">Academic Calculators</a></li>
-                        <li><a href="https://tools.famral.com/pdf">PDF Utilities</a></li>
-                        <li><a href="https://tools.famral.com/seo">SEO Tools</a></li>
-                    </ul>
-                </div>
             </div>
 
             <div class="footer-content">
