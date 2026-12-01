@@ -588,7 +588,7 @@
                 <div>
                     <h4>Explore</h4>
                     <ul>
-                        <li><a href="https://navigator.famral.com/">JoSAA Choice Builder</a></li>
+                        <li><a href="/navigator">JoSAA Choice Builder</a></li>
                         <li><a href="https://database.famral.com/">JoSAA Cutoff Data</a></li>
                     </ul>
                 </div>
