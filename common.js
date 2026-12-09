@@ -591,6 +591,8 @@
                         <li><a href="/practice">JEE Mains Mock Test</a></li>
                         <li><a href="/navigator">JoSAA Choice Builder</a></li>
                         <li><a href="https://cutoff.famral.com/">JEE Main Cutoff</a></li>
+                        <li><a href="https://rtuonline.in/papers/">RTU PYQ Papers</a></li>
+
                     </ul>
                 </div>
                 <!-- Col 2: College Predictors -->
