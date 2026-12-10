@@ -656,12 +656,9 @@
                         <li><a href="/exam/jee-main">JEE Main 2027</a></li>
                         <li><a href="/exam/jee-advanced">JEE Advanced 2027</a></li>
                         <li><a href="/exam/cuet">CUET UG 2027</a></li>
-                        <li><a href="/exam/viteee">VITEEE 2027</a></li>
                         <li><a href="/exam/bitsat">BITSAT 2027</a></li>
                         <li><a href="/exam/met">MET 2027</a></li>
-                        <li><a href="/exam/srmjeee">SRMJEEE 2027</a></li>
                         <li><a href="/exam/kiitee">KIITEE 2027</a></li>
-                        <li><a href="https://jeerankpredictor.com/">JEE Rank Predictor</a></li>
                         <li><a href="/exam/reap">REAP 2027</a></li>
                         <li><a href="/exam/comedk">COMEDK 2027</a></li>
                         <li><a href="/exam/kcet">KCET 2027</a></li>
